@@ -1,0 +1,87 @@
+origin,destination,distance_miles
+Seattle,Tacoma,25.0
+Tacoma,Seattle,25.0
+Tacoma,Olympia,26.1
+Olympia,Tacoma,26.1
+Olympia,Portland,105.7
+Portland,Olympia,105.7
+Portland,Salem,43.2
+Salem,Portland,43.2
+Salem,Eugene,61.6
+Eugene,Salem,61.6
+Seattle,Ellensburg,93.6
+Ellensburg,Seattle,93.6
+Ellensburg,Spokane,153.2
+Spokane,Ellensburg,153.2
+Spokane,Salt Lake City,549.5
+Salt Lake City,Spokane,549.5
+Salt Lake City,Denver,370.6
+Denver,Salt Lake City,370.6
+Denver,Kansas City,557.2
+Kansas City,Denver,557.2
+Kansas City,St. Louis,237.8
+St. Louis,Kansas City,237.8
+St. Louis,Chicago,262.3
+Chicago,St. Louis,262.3
+Chicago,Detroit,237.0
+Detroit,Chicago,237.0
+Detroit,Cleveland,90.2
+Cleveland,Detroit,90.2
+Cleveland,Columbus,126.3
+Columbus,Cleveland,126.3
+Columbus,Pittsburgh,161.9
+Pittsburgh,Columbus,161.9
+Pittsburgh,Philadelphia,257.1
+Philadelphia,Pittsburgh,257.1
+Philadelphia,New York City,80.5
+New York City,Philadelphia,80.5
+New York City,Boston,190.2
+Boston,New York City,190.2
+Charlotte,Raleigh,129.8
+Raleigh,Charlotte,129.8
+Raleigh,Richmond,138.7
+Richmond,Raleigh,138.7
+Richmond,Washington,96.9
+Washington,Richmond,96.9
+Washington,Philadelphia,123.3
+Philadelphia,Washington,123.3
+Atlanta,Charlotte,226.2
+Charlotte,Atlanta,226.2
+Nashville,Atlanta,214.9
+Atlanta,Nashville,214.9
+Jacksonville,Orlando,125.1
+Orlando,Jacksonville,125.1
+Orlando,Miami,205.3
+Miami,Orlando,205.3
+Dallas,Austin,182.1
+Austin,Dallas,182.1
+Austin,San Antonio,73.6
+San Antonio,Austin,73.6
+Dallas,Oklahoma City,190.4
+Oklahoma City,Dallas,190.4
+Oklahoma City,Wichita,153.7
+Wichita,Oklahoma City,153.7
+Phoenix,Tucson,106.0
+Tucson,Phoenix,106.0
+Phoenix,Las Vegas,256.1
+Las Vegas,Phoenix,256.1
+Las Vegas,Los Angeles,228.4
+Los Angeles,Las Vegas,228.4
+Los Angeles,San Diego,111.5
+San Diego,Los Angeles,111.5
+Los Angeles,San Francisco,347.4
+San Francisco,Los Angeles,347.4
+San Francisco,Sacramento,75.0
+Sacramento,San Francisco,75.0
+Sacramento,Reno,111.4
+Reno,Sacramento,111.4
+Reno,Salt Lake City,426.9
+Salt Lake City,Reno,426.9
+Houston,Dallas,224.8
+Dallas,Houston,224.8
+Houston,San Antonio,189.1
+San Antonio,Houston,189.1
+Anchorage,Fairbanks,259.3
+Fairbanks,Anchorage,259.3
+Anchorage,Juneau,573.5
+Juneau,Anchorage,573.5
